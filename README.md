@@ -1,5 +1,4 @@
-# TakeHomeTest_Agrinas
-# PT Agrinas Pangan Nusantara - Febianne Diva Prinita
+# Take Home Test DS Junior HR Technology - PT Agrinas Pangan Nusantara - Febianne Diva Prinita
 
 Penempatan manajer koperasi desa: cleansing data kandidat, batas jarak berbasis data, dan algoritma penempatan.
 
