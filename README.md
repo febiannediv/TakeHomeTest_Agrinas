@@ -5,7 +5,7 @@ Penempatan manajer koperasi desa: cleansing data kandidat, batas jarak berbasis 
 ## Isi Repository
 | File | Keterangan |
 |---|---|
-| [take_home_hr_tech.ipynb](take_home_hr_tech.ipynb) | Notebook Python (Google Colab) berisi seluruh proses dari data mentah sampai Excel |
+| [take_home_hr_tech.ipynb](febianne%20diva%20prinita%20_take_home_hr_tech.ipynb) | Notebook Python (Google Colab) berisi seluruh proses dari data mentah sampai Excel |
 | [hasil_penempatan_HR.xlsx](hasil_penempatan_HR.xlsx) | **File untuk tim HR**: hasil penempatan, kandidat yang tidak ditempatkan beserta alasannya, dan ringkasan per provinsi |
 | [kandidat_bersih.csv](kandidat_bersih.csv) | Tabel kandidat bersih hasil cleansing (soal 1a) |
 | [1a_ringkasan_cleansing.xlsx](1a_ringkasan_cleansing.xlsx) | Ringkasan masalah data, jumlah baris terdampak, dan tindakan yang dilakukan (soal 1a) |
