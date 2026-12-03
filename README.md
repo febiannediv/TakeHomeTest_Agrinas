@@ -18,10 +18,10 @@ Penempatan manajer koperasi desa: cleansing data kandidat, batas jarak berbasis 
 Untuk batch berikutnya: ganti path di `proses_batch('...xlsx')` (Langkah 3). Header sheet dicari otomatis dan nama kolom dipetakan lewat kamus `SINONIM`.
 
 ## Hasil utama
-- 24.260 baris (3 sheet) -> **24.000 kandidat unik**; tidak ada kandidat unik yang dihapus. 260 baris dobel antar sheet identik setelah dibakukan.
+- 24.260 baris (3 sheet) -> **24.000 kandidat unik**; tidak ada kandidat unik yang dihapus. 260 baris duplikat antar sheet identik setelah di standarisasi.
 - Batas jarak penempatan: **40 km**. Resign dalam 330 hari ~18-20% pada jarak <=30 km, naik ke 26% di 30-40 km, 54-61% di atas 100 km. Alasan resign terkait jarak/lokasi baru muncul mulai 40 km.
-- **20.016 kandidat ditempatkan, 3.984 tidak**; jarak median 1,5 km, P90 18 km, maks 40 km.
-- Waktu eksekusi algoritma ~9 detik (24.000 kandidat x 27.792 koperasi) di Colab/laptop umum.
+- **20.015 kandidat ditempatkan, 3.985 tidak**; jarak median 1,5 km, P90 18.4 km, maks 40 km.
+- Waktu eksekusi algoritma 19.6 detik (24.000 kandidat x 27.792 koperasi) di Colab/laptop umum.
 - Hasil identik dengan brute force pada uji satu provinsi (2.891 dari 2.891 penempatan).
 
 ## Asumsi
