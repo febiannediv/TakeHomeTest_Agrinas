@@ -2,14 +2,14 @@
 
 Penempatan manajer koperasi desa: cleansing data kandidat, batas jarak berbasis data, dan algoritma penempatan.
 
-## Isi repository
-| File | Fungsi |
+## Isi Repository
+| File | Keterangan |
 |---|---|
-| `take_home_hr_tech.ipynb` | Notebook Python (Google Colab) |
-| `hasil_penempatan_HR.xlsx` | Excel untuk tim HR: penempatan, tidak ditempatkan + alasan, ringkasan per provinsi |
-| `1a_ringkasan_cleansing.xlsx` | Ringkasan masalah data, jumlah baris terdampak, tindakan |
-| `kandidat_bersih.csv` | Tabel kandidat bersih |
-| slide presentasi | Rancangan solusi (2a), temuan, rekomendasi, jawaban soal 4 |
+| [take_home_hr_tech.ipynb](take_home_hr_tech.ipynb) | Notebook Python (Google Colab) berisi seluruh proses dari data mentah sampai Excel |
+| [hasil_penempatan_HR.xlsx](hasil_penempatan_HR.xlsx) | **File untuk tim HR**: hasil penempatan, kandidat yang tidak ditempatkan beserta alasannya, dan ringkasan per provinsi |
+| [kandidat_bersih.csv](kandidat_bersih.csv) | Tabel kandidat bersih hasil cleansing (soal 1a) |
+| [1a_ringkasan_cleansing.xlsx](1a_ringkasan_cleansing.xlsx) | Ringkasan masalah data, jumlah baris terdampak, dan tindakan yang dilakukan (soal 1a) |
+| [slide presentasi] (PPT - Febianne Diva Prinita - Take Home Test Seleksi Data Scientist Junior HR Technology) | Rancangan solusi (2a), temuan, rekomendasi, dan jawaban soal 4 |
 
 ## Cara menjalankan
 1. Buka notebook di Google Colab. 2. Jalankan Langkah awal dan menghubungkan dengan google drive `dataset_takehome_hr_tech.zip`. 3. Jalankan semua sel (Runtime > Run all). Hasil ada di `/content/hasil`.
