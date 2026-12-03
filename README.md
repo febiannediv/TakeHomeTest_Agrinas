@@ -9,7 +9,7 @@ Penempatan manajer koperasi desa: cleansing data kandidat, batas jarak berbasis 
 | [hasil_penempatan_HR.xlsx](hasil_penempatan_HR.xlsx) | **File untuk tim HR**: hasil penempatan, kandidat yang tidak ditempatkan beserta alasannya, dan ringkasan per provinsi |
 | [kandidat_bersih.csv](kandidat_bersih.csv) | Tabel kandidat bersih hasil cleansing (soal 1a) |
 | [1a_ringkasan_cleansing.xlsx](1a_ringkasan_cleansing.xlsx) | Ringkasan masalah data, jumlah baris terdampak, dan tindakan yang dilakukan (soal 1a) |
-| [PPT - Febianne Diva Prinita - Take Home Test Seleksi Data Scientist Junior HR Technology_compressed.pptx](PPT%20-%20Febianne%20Diva%20Prinita%20-%20Take%20Home%20Test%20Seleksi%20Data%20Scientist%20Junior%20HR%20Technology_compressed.pdf) | Slide presentasi: temuan, rekomendasi, rancangan solusi (2a), dan jawaban soal 4 |
+| [PPT_Febianne_TakeHomeTest.pdf](PPT_Febianne_TakeHomeTest.pdf) | Slide presentasi: temuan, rekomendasi, rancangan solusi (2a), dan jawaban soal 4 |
 
 ## Cara menjalankan
 1. Buka notebook di Google Colab.
