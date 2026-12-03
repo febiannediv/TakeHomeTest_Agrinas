@@ -1,1 +1,36 @@
 # TakeHomeTest_Agrinas
+# PT Agrinas Pangan Nusantara - Febianne Diva Prinita
+
+Penempatan manajer koperasi desa: cleansing data kandidat, batas jarak berbasis data, dan algoritma penempatan.
+
+## Isi repository
+| File | Fungsi |
+|---|---|
+| `take_home_hr_tech.ipynb` | Notebook Python (Google Colab) |
+| `hasil_penempatan_HR.xlsx` | Excel untuk tim HR: penempatan, tidak ditempatkan + alasan, ringkasan per provinsi |
+| `1a_ringkasan_cleansing.xlsx` | Ringkasan masalah data, jumlah baris terdampak, tindakan |
+| `kandidat_bersih.csv` | Tabel kandidat bersih |
+| slide presentasi | Rancangan solusi (2a), temuan, rekomendasi, jawaban soal 4 |
+
+## Cara menjalankan
+1. Buka notebook di Google Colab. 2. Jalankan Langkah awal dan menghubungkan dengan google drive `dataset_takehome_hr_tech.zip`. 3. Jalankan semua sel (Runtime > Run all). Hasil ada di `/content/hasil`.
+Untuk batch berikutnya: ganti path di `proses_batch('...xlsx')` (Langkah 3). Header sheet dicari otomatis dan nama kolom dipetakan lewat kamus `SINONIM`.
+
+## Hasil utama
+- 24.260 baris (3 sheet) -> **24.000 kandidat unik**; tidak ada kandidat unik yang dihapus. 260 baris dobel antar sheet identik setelah dibakukan.
+- Batas jarak penempatan: **40 km**. Resign dalam 330 hari ~18-20% pada jarak <=30 km, naik ke 26% di 30-40 km, 54-61% di atas 100 km. Alasan resign terkait jarak/lokasi baru muncul mulai 40 km.
+- **20.016 kandidat ditempatkan, 3.984 tidak**; jarak median 1,5 km, P90 18 km, maks 40 km.
+- Waktu eksekusi algoritma ~9 detik (24.000 kandidat x 27.792 koperasi) di Colab/laptop umum.
+- Hasil identik dengan brute force pada uji satu provinsi (2.891 dari 2.891 penempatan).
+
+## Asumsi
+1. Skor kognitif >100 dianggap skala 0-1000 -> dibagi 10 (31 baris). Skor kosong (505 baris) tidak ditebak: diurutkan terakhir di kelompoknya.
+2. "Cerai Mati" (402 baris) tidak ada di aturan prioritas -> dihitung "Belum Menikah" (parameter `CERAI_MATI_SEBAGAI`).
+3. Kode wilayah yang tidak ada di referensi (80 baris) dinaikkan ke level induk yang valid.
+4. Lokasi kandidat: koordinat > titik tengah desa > kecamatan > kabupaten (dari kode atau alamat teks). 69 kandidat hanya punya nama kabupaten yang ada di >1 provinsi -> tidak ditempatkan, perlu verifikasi HR.
+5. Jarak = garis lurus (haversine) dari titik lokasi kandidat ke koordinat koperasi, bukan jarak tempuh jalan.
+6. Riwayat: 120 baris kembar persis dan 40 baris tanggal keluar < tanggal mulai dibuang dari analisis jarak.
+7. Hubungan jarak dan resign adalah asosiasi, bukan bukti sebab-akibat. Karena keputusan seseorang untuk resign tidak hanya dipengaruhi oleh jarak penempatan. Ada faktor lain seperti gaji, kondisi keluarga, akses transportasi, dan lingkungan kerja.
+
+## Algoritma singkat
+Kandidat diurutkan (prioritas, skor tertinggi, ID). Tiap provinsi punya satu KD-Tree koperasi `butuh_manajer = ya`. Tiap kandidat mencari tetangga terdekat yang masih kosong dalam radius 40 km; kalau semua tetangga terisi, pencarian diperluas. Kompleksitas ~ O(N log M) dibanding O(N x M) = 670 juta pasangan pada brute force.
