@@ -11,6 +11,13 @@ Penempatan manajer koperasi desa: cleansing data kandidat, batas jarak berbasis 
 | [1a_ringkasan_cleansing.xlsx](1a_ringkasan_cleansing.xlsx) | Ringkasan masalah data, jumlah baris terdampak, dan tindakan yang dilakukan (soal 1a) |
 | [PPT_Febianne_TakeHomeTest.pdf](PPT_Febianne_TakeHomeTest.pdf) | Slide presentasi: temuan, rekomendasi, rancangan solusi (2a), dan jawaban soal 4 |
 
+## Data Input
+Notebook menggunakan empat file sumber data yang disimpan dalam [dataset_takehome_hr_tech.zip](dataset_takehome_hr_tech.zip):
+1. kandidat_manajer_batch_nov2026.xlsx — data kandidat dengan 3 sheet.
+2. koperasi.csv — data koperasi.
+3. referensi_wilayah.csv — referensi wilayah dan koordinat.
+4. riwayat_penempatan.csv — data riwayat penempatan dan resign.
+   
 ## Cara menjalankan
 1. Buka notebook di Google Colab.
 2. Jalankan Langkah awal dan menghubungkan dengan google drive `dataset_takehome_hr_tech.zip`.
